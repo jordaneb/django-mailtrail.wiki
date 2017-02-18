@@ -1,1 +1,1 @@
-Welcome to the django-mailtrail wiki!
+Welcome to the Django MailTrail wiki!
